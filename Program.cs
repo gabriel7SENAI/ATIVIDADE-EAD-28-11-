@@ -108,12 +108,12 @@ Console.Clear();
 
 
 
-Aluno aluno = new Aluno();
+// Aluno aluno = new Aluno();
 
-Console.Write("digite sua 1° nota: ");
-aluno.Nota1 = double.Parse(Console.ReadLine());
+// Console.Write("digite sua 1° nota: ");
+// aluno.Nota1 = double.Parse(Console.ReadLine());
 
-Console.Write("digite sua 2° nota: ");
-aluno.Nota2 = double.Parse(Console.ReadLine());
+// Console.Write("digite sua 2° nota: ");
+// aluno.Nota2 = double.Parse(Console.ReadLine());
 
-Console.WriteLine($"sua média é de {aluno.CalcularMedia()}. sua situação é: {aluno.VerificarSituacao()}");
+// Console.WriteLine($"sua média é de {aluno.CalcularMedia()}. sua situação é: {aluno.VerificarSituacao()}");
